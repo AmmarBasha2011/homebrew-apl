@@ -8,7 +8,6 @@ class AplLang < Formula
   homepage "https://ammarbasha2011.github.io/APL/"
   url "https://github.com/AmmarBasha2011/APL/releases/download/v1.0.0-alpha.26/APL-1.0.0-alpha.26-linux-amd64.deb"
   sha256 "435c1e66d62d3d1848999b2104608f4c115d7cbc2ab2e07f8acf92756d818b16"
-  version "1.0.0-alpha.26"
   license "PSF-2.0"
 
   depends_on :linux
